@@ -21,7 +21,7 @@
 ### Windows
 [AutoHotKey](https://www.autohotkey.com/) を利用します。公式サイトからv2.0をダウンロード、インストールしてください。
 
-[Release](../../releases/latest)から設定ファイル（ahkスクリプト）をダウンロードし、ダブルクリックすると起動します。
+[Releases](../../releases/latest)からautohotkey.zipをダウンロード、解凍し、その中の設定ファイル（ahkスクリプト）をダブルクリックすると起動します。
 .ahkファイルが三つありますが、とくに理由がなければinroll_unicode.ahkを使ってください。いずれも中身はテキストファイルなので、キーの入れ替えなどがしたければメモ帳などで開けば大体わかると思います。
 
 #### inroll_unicode.ahk
